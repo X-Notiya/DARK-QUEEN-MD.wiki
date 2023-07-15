@@ -1,5 +1,5 @@
 <p align="center"> 
-<b>༺═════════[🦑⃝🧚‍♀️CHAMOD-MD🦑⃝🧚‍♀️]══════════༻</b>
+<b>༺═════════[DARK QUEEN MD]══════════༻</b>
 </p>
 <p align="center"> 
 <img src="https://telegra.ph/file/85d754568883e4b77bfdd.jpg" width="300" height="300"/>
